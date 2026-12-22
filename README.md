@@ -2,6 +2,10 @@
 
 An interactive data visualization project built with **Tableau** to explore global population patterns, compare countries, and examine population growth and density.
 
+## Dashboard Preview
+
+![Global Population Analysis dashboard](Screenshots/dashboard-overview.png)
+
 ## Project Overview
 
 This project presents a country-level view of population data through a collection of charts and an interactive dashboard. It focuses on population distribution, growth rates, density, and projected population trends.
