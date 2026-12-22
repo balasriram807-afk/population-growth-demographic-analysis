@@ -28,25 +28,18 @@ The project uses the **World Population Dataset** by Sourav Banerjee, available 
 
 [World Population Dataset — Kaggle](https://www.kaggle.com/datasets/iamsouravbanerjee/world-population-dataset)
 
-The dataset is not included in this repository. Please download it from Kaggle and review its current license and usage conditions before reusing or redistributing the data.
+The source CSV is not included in this repository. Please download it from Kaggle and review the dataset's current license and usage conditions before reusing or redistributing it.
+
+> **Note about the Tableau workbook:** A packaged Tableau workbook (`.twbx`) can contain an embedded data extract. This project's workbook includes a `.hyper` extract, so do not upload the packaged workbook to a public repository until you have confirmed that the dataset terms permit redistribution.
 
 ## Repository Contents
 
-The Tableau workbook and dashboard preview images will be added to this repository.
-
-```text
-population-growth-demographic-analysis/
-├── README.md
-├── Tableau/
-│   └── DATA VISUALIZATION PROJECT.twbx
-└── Screenshots/
-    └── dashboard.png
-```
+Dashboard preview images will be added to the `Screenshots/` folder. The packaged workbook is being kept out of the public repository pending license confirmation.
 
 ## How to View
 
-1. Download the Tableau workbook (`.twbx`) from the **Tableau** folder.
-2. Open it using Tableau Desktop or Tableau Public.
+1. Download the dataset from the Kaggle link above, subject to its terms.
+2. Open the Tableau workbook locally in Tableau Desktop or Tableau Public.
 3. Interact with the available sheets and dashboard.
 
 ## Author
