@@ -6,6 +6,20 @@ An interactive data visualization project built with **Tableau** to explore glob
 
 ![Global Population Analysis dashboard](Screenshots/dashboard-overview.png)
 
+## Individual Chart Previews
+
+### Top 10 Countries by Population (2025)
+![Top 10 Countries by Population](Screenshots/top-10-population.png)
+
+### Fastest Growing Countries by Population (%)
+![Fastest Growing Countries](Screenshots/growth-rate.png)
+
+### Population Growth vs Density
+![Population Growth vs Density](Screenshots/population-density.png)
+
+### World Population Map (2025)
+![World Population Map](Screenshots/world-population-map.png)
+
 ## Project Overview
 
 This project presents a country-level view of population data through a collection of charts and an interactive dashboard. It focuses on population distribution, growth rates, density, and projected population trends.
@@ -38,13 +52,13 @@ The source CSV is not included in this repository. Please download it from Kaggl
 
 ## Repository Contents
 
-Dashboard preview images will be added to the `Screenshots/` folder. The packaged workbook is being kept out of the public repository pending license confirmation.
+Dashboard and individual chart screenshots are available in the `Screenshots/` folder. The packaged workbook is not included because it contains an embedded data extract; redistribution permission should be confirmed before publishing it.
 
 ## How to View
 
-1. Download the dataset from the Kaggle link above, subject to its terms.
-2. Open the Tableau workbook locally in Tableau Desktop or Tableau Public.
-3. Interact with the available sheets and dashboard.
+1. Use the screenshots in this repository to preview the visualizations.
+2. Download the dataset from the Kaggle link above, subject to its license and terms.
+3. The packaged Tableau workbook is not currently distributed in this repository.
 
 ## Author
 
